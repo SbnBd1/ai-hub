@@ -5,7 +5,6 @@ var ais=[
 {name:"Grok",sub:"xAI - Grok",url:"https://grok.com/",c:"#222222",b:"Gr"},
 {name:"Perplexity",sub:"Perplexity AI",url:"https://www.perplexity.ai/",c:"#20808d",b:"Pe"},
 {name:"Meta AI",sub:"Meta AI",url:"https://www.meta.ai/",c:"#0082fb",b:"Me"},
-{name:"Gemini",sub:"Google Gemini",url:"https://gemini.google.com/",c:"#4285f4",b:"Ge"}
 ];
 var hub=document.getElementById('hub');
 ais.forEach(function(a){var link=document.createElement('a');link.className='card';link.href=a.url;link.target='_blank';link.rel='noopener';link.innerHTML='<span class="badge" style="--c:'+a.c+'">'+a.b+'</span><strong>'+a.name+'</strong><span>'+a.sub+'</span><em>'+'\u0996\u09c7\u09be\u09b2\u09cb \u2192</em>';hub.appendChild(link);});
